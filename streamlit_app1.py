@@ -310,7 +310,7 @@ def page_analysis():
         def color_status(val):
             color = 'green' if val == 'Matched' else 'red'
             return f'color: {color}; font-weight: bold'
-        st.dataframe(matched_results.style.applymap(color_status, subset=['Match_Status']))
+        st.dataframe(matched_results)
 
     st.markdown("---")
     st.markdown("### Step 2: AI Fraud Detection")
